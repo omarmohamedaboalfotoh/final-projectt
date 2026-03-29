@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Projects - Omar Mohamed</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-mode">
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">O</div>
+                <span class="logo-text">Omar Mohamed</span>
+            </a>
+            
+            <button class="mobile-menu-toggle" aria-label="Toggle Menu">
+                <i class="ph ph-list"></i>
+            </button>
+
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+                <button class="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <i class="ph ph-sun sun-icon"></i>
+                    <i class="ph ph-moon moon-icon" style="display:none;"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="projects-hero section-padding">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Selected Projects</h2>
+                    <p class="section-subtitle">A collection of my recent work, ranging from business dashboards to elegant landing pages.</p>
+                </div>
+
+                <div class="projects-detailed-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card-detailed fade-in">
+                        <div class="browser-mockup">
+                            <div class="browser-top">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <div class="browser-address">furni.studio</div>
+                            </div>
+                            <div class="project-img-container">
+                                <img src="project1.png" alt="Furni - Interior Design Studio">
+                            </div>
+                        </div>
+                        <div class="project-info-detailed">
+                            <h3>Furni</h3>
+                            <p>A modern interior design studio website featuring crafted material showcases, testimonials, and a clean, minimalist UI.</p>
+                            <div class="project-tags">
+                                <span class="tag">Interior Design</span>
+                                <span class="tag">Modern UI</span>
+                                <span class="tag">E-commerce</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://omarmohamedaboalfotoh.github.io/onsite5/" target="_blank" class="btn btn-primary">
+                                    <i class="ph ph-arrow-square-out"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card-detailed fade-in">
+                        <div class="browser-mockup">
+                            <div class="browser-top">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <div class="browser-address">foodlover.eg</div>
+                            </div>
+                            <div class="project-img-container">
+                                <img src="project2.png" alt="Food Lover Restaurant">
+                            </div>
+                        </div>
+                        <div class="project-info-detailed">
+                            <h3>Food Lover Restaurant</h3>
+                            <p>An inviting restaurant platform with over 25 years of experience, featuring a digital menu, special offers, and food gallery.</p>
+                            <div class="project-tags">
+                                <span class="tag">Restaurant</span>
+                                <span class="tag">History</span>
+                                <span class="tag">Egypt</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://omarmohamedaboalfotoh.github.io/restaurant/" target="_blank" class="btn btn-primary">
+                                    <i class="ph ph-arrow-square-out"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card-detailed fade-in">
+                        <div class="browser-mockup">
+                            <div class="browser-top">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                                <div class="browser-address">appexy.app</div>
+                            </div>
+                            <div class="project-img-container">
+                                <img src="project3.png" alt="Appexy Activity Application">
+                            </div>
+                        </div>
+                        <div class="project-info-detailed">
+                            <h3>Appexy</h3>
+                            <p>A smart solution for busy people to manage activities, featuring pricing plans, smart features, and mobile integration.</p>
+                            <div class="project-tags">
+                                <span class="tag">Activity Tracker</span>
+                                <span class="tag">SaaS</span>
+                                <span class="tag">App Landing</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://omarmohamedaboalfotoh.github.io/nsite4/" target="_blank" class="btn btn-primary">
+                                    <i class="ph ph-arrow-square-out"></i> Live Demo
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Omar Mohamed. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <button id="back-to-top" class="back-to-top" aria-label="Back to Top">
+        <i class="ph ph-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
